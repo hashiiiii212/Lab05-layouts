@@ -1,0 +1,57 @@
+.block{
+display:block;
+background:#3498db;
+color:white;
+padding:10px;
+margin:10px 0;
+}
+
+.inline{
+display:inline;
+background:#e74c3c;
+color:white;
+padding:5px;
+}
+
+.inline-block{
+display:inline-block;
+background:#2ecc71;
+color:white;
+padding:10px;
+margin:10px;
+}
+
+.display-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.display-card {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.display-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.display-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Specific display classes for demo */
+.block { display: block; }
+.inline { display: inline; }
+.inline-block { display: inline-block; }
+.none { display: none; }

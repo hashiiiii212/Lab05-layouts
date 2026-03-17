@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Holy Grail Layout</title>
+
+<link rel="stylesheet" href="../styles/base.css">
+<link rel="stylesheet" href="../styles/grid.css">
+<link rel="stylesheet" href="../styles/responsive.css">
+
+<style>
+.container{
+display:grid;
+grid-template-areas:
+"header header header"
+"left main right"
+"footer footer footer";
+grid-template-columns:1fr 2fr 1fr;
+gap:10px;
+}
+
+header{grid-area:header;background:#3498db;color:white;padding:10px;}
+main{grid-area:main;background:#ecf0f1;padding:10px;}
+.left{grid-area:left;background:#bdc3c7;padding:10px;}
+.right{grid-area:right;background:#bdc3c7;padding:10px;}
+footer{grid-area:footer;background:#2c3e50;color:white;padding:10px;}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+<header>Header</header>
+<div class="left">Left Sidebar</div>
+<main>Main Content</main>
+<div class="right">Right Sidebar</div>
+<footer>Footer</footer>
+</div>
+
+</body>
+</html>

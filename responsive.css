@@ -1,0 +1,16 @@
+@media (max-width:768px){
+
+.flex{
+flex-direction:column;
+}
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.left, .right{
+float:none;
+width:100%;
+}
+
+}

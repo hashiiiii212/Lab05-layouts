@@ -1,0 +1,90 @@
+.sticky{
+position:sticky;
+top:0;
+background:#3498db;
+color:white;
+padding:10px;
+text-align:center;
+}
+
+.box{
+position:relative;
+top:20px;
+left:20px;
+background:#2ecc71;
+padding:20px;
+color:white;
+}
+
+.absolute{
+position:absolute;
+top:150px;
+left:50px;
+background:#e74c3c;
+padding:20px;
+color:white;
+}
+
+.position-container {
+  position: relative;
+  height: 600px; /* for demo scrolling */
+  padding: 20px;
+  background: #f4f7f6;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.pos-box {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+  flex: 1 1 200px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.pos-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* Position types */
+.static { position: static; }
+.relative { position: relative; top: 10px; left: 10px; }
+.absolute { position: absolute; top: 50px; left: 50px; }
+.fixed { position: fixed; bottom: 10px; right: 10px; width: 200px; }
+.sticky { position: sticky; top: 0; }
+
+.position-container {
+  position: relative;
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.pos-box {
+  background: #f4f7f6;
+  border-radius: 10px;
+  padding: 20px;
+  width: 180px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.pos-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.static { position: static; }
+.relative { position: relative; top: 10px; left: 10px; }
+.absolute { position: absolute; top: 50px; left: 50px; }
+.fixed { position: fixed; top: 10px; right: 10px; }
+.sticky { position: sticky; top: 0; background: #d1e8ff; }

@@ -1,0 +1,27 @@
+.center{
+text-align:center;
+}
+
+.mt-20{
+margin-top:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.btn{
+background:#3498db;
+color:white;
+padding:10px 15px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#2980b9;
+}
